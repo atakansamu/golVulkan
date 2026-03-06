@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    "glfw3",
+    "glm",
+    "imgui",
+    "sdl3",
+    "stb3",
+    "ktx",
+    "assimp"
+  ]
+}

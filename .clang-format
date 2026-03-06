@@ -1,0 +1,37 @@
+
+# .clang-format template
+---
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Indentation and Spacing
+IndentWidth: 4
+ColumnLimit: 100
+UseTab: Never
+Standard: Latest
+
+# Brace Wrapping
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterClass: true
+  AfterControlStatement: false
+  AfterEnum: true
+  AfterFunction: true
+  AfterNamespace: false
+  BeforeElse: false
+  BeforeCatch: false
+  IndentBraces: false
+
+# Alignment
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignOperands: true
+
+# Cleanliness
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+FixNamespaceComments: true
+IncludeBlocks: Regroup
+SortIncludes: true
